@@ -1,0 +1,1 @@
+[Link to Client class diagram](https://imgur.com/a/wYKHmyB)
